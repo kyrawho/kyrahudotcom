@@ -57,6 +57,7 @@
     wire("[data-letterboxd]", P.letterboxd, "Letterboxd");
     wire("[data-instagram]", P.instagram, P.instagramHandle);
     wire("[data-resume]", P.resume, "Résumé");
+    wire("[data-calendar]", P.calendar, "Calendar");
   }
 
   /* ---------- Home launchpad ---------- */

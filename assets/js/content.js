@@ -38,6 +38,7 @@ window.SITE = {
     mezzanine: "https://www.theaterdiary.com/user/self/?id=SmaIqfIU5T",
     showscore: "https://www.show-score.com/member/kyrawho",
     broadwaynotion: "https://tinyurl.com/kyrabroadway",
+    calendar: "/calendar",
 
     /* Headshot lives on the About page now. Save your photo as this file
        (a web-friendly JPG, ~800px wide is plenty). */
