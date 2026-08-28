@@ -77,10 +77,10 @@ window.SITE = {
     {
       company: "FoodServiceIQ",
       title: "Head of Operations",
-      dates: "2025 – PRESENT",
+      dates: "2025 – 2026",
       summary:
         "Strategic ops leader. Built the company's operational backbone " +
-        "and leads a team of three project managers."
+        "and led a team of three project managers."
     },
     {
       company: "Success Academy Charter Schools",
