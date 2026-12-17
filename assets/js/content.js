@@ -144,6 +144,13 @@ window.SITE = {
      "Request access" link pointing at LinkedIn instead of a live link. */
   projects: [
     {
+      title: "Amy's Kitchen",
+      tagline: "Time capsule of dinners",
+      description: "My dad wanted a way to see all of the wonderful meals my mom made over the years.",
+      link: "/amyskitchen/",
+      cta: "Visit Amy's Kitchen"
+    },
+    {
       title: "The Gamers' Heardle",
       tagline: "A daily song-guessing game I built for my mom.",
       description:
