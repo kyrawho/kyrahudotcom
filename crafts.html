@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Crafts — Kyra Hu</title>
-  <meta name="description" content="Things Kyra Hu makes by hand — shared at @kyraskrafts. A small, growing gallery of craft projects." />
+  <title>Handmade — Kyra Hu</title>
+  <meta name="description" content="Kyra Hu’s Christmas cards and KyrasKrafts." />
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Crafts — Kyra Hu" />
-  <meta property="og:description" content="Things I make by hand, shared at @kyraskrafts." />
+  <meta property="og:title" content="Handmade — Kyra Hu" />
+  <meta property="og:description" content="Kyra Hu’s Christmas cards and KyrasKrafts." />
   <meta property="og:url" content="https://kyrahu.com/crafts" />
   <meta property="og:image" content="https://kyrahu.com/assets/img/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -44,7 +44,7 @@
         <li><a href="/about">About</a></li>
         <li><a href="/experience">Experience</a></li>
         <li><a href="/digital">Digital</a></li>
-        <li><a data-instagram>Handmade</a></li>
+        <li><a href="/crafts" class="active" aria-current="page">Handmade</a></li>
         <li><a href="assets/resume/Kyra-Hu-Resume.pdf" data-resume>Résumé</a></li>
       </ul>
     </div>
@@ -53,17 +53,20 @@
   <main class="section">
     <div class="wrap">
       <div class="page-head">
-        <p class="eyebrow">Crafts</p>
-        <h1>Things I make with my hands.</h1>
-        <p class="section-lead">
-          Away from screens, I make things — and share the ones I love on Instagram.
-          A small, growing gallery lives below.
-        </p>
-        <p class="crafts-follow"><a class="text-link" data-crafts-follow href="https://www.instagram.com/kyraskrafts/">Follow @kyraskrafts &rarr;</a></p>
+        <h1>Handmade</h1>
       </div>
-
-      <!-- Craft tiles rendered from content.js (crafts array). -->
-      <div class="craft-grid" data-crafts></div>
+      <div class="proj-grid">
+        <a class="proj-card proj-card-compact" href="/xmas26">
+          <h2 class="proj-title">XMAS 2026</h2>
+          <span class="proj-card-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <article class="proj-card proj-card-compact">
+          <h2 class="proj-title">KYRASKRAFTS</h2>
+          <a class="proj-card-arrow" href="https://www.instagram.com/kyraskrafts/" aria-label="KyrasKrafts on Instagram">
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </article>
+      </div>
     </div>
   </main>
 
