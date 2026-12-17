@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>Meal Album · Amy’s Kitchen</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amy’s Kitchen">
+  <meta property="og:description" content="A collection of meals from 2020-2026, highlighting healthy cooking and vegetarian-forward cuisine.">
+  <meta property="og:image" content="https://kyrawho.github.io/amys-kitchen/photos/13.jpg">
+  <meta property="og:image:alt" content="Kani California rolls">
+  <link rel="icon" type="image/png" sizes="180x180" href="../favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon.png">
+  <script src="../navigation.js" defer></script>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="../app.js"></script>
+</head>
+<body data-page="album">
+  <a class="skip-link" href="#album">Skip to the meal album</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="../">Amy’s Kitchen<span aria-hidden="true">.</span></a>
+      <button class="masthead-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu" hidden>
+        <span class="masthead-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="main-nav" aria-label="Main">
+        <a href="../about/">About</a>
+        <a href="../album/" aria-current="page">Meal Album</a>
+        <a href="../list/">List Generator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell album" id="album">
+    <div class="page-intro album-heading">
+      <div>
+        <h1>Meal Album</h1>
+        <p>Six main years of meal logs (2020-2025) with a few bonuses from 2018-19 and 2026.</p>
+      </div>
+      <p id="result-count" data-load-error="The album couldn’t load. Restart the local server and reload this page." role="status" aria-atomic="true">Loading the album…</p>
+    </div>
+    <div class="album-filters">
+      <nav class="chapter-nav" id="chapters" aria-label="Browse by year"></nav>
+    </div>
+    <div id="catalog" class="meal-grid"></div>
+    <noscript><p>Enable JavaScript to browse the local album.</p></noscript>
+  </main>
+  <footer class="shell footer"><a href="../">Amy’s Kitchen</a></footer>
+</body>
+</html>

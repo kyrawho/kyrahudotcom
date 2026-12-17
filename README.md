@@ -112,6 +112,18 @@ git push
 
 Pages redeploys automatically within a minute or two.
 
+### Update Amy's Kitchen
+
+[Amy's Kitchen](https://kyrahu.com/amyskitchen/) is served from the `amyskitchen/` folder. Edit the app in the [Amy's Kitchen repo](https://github.com/kyrawho/amys-kitchen), then refresh the portfolio's export. Run this from the root of your `kyrahudotcom` checkout, using the path to your Amy's Kitchen checkout:
+
+```sh
+export_dir="$(mktemp -d)"
+python3 ~/Documents/amys-kitchen/kitchen.py --build "$export_dir" &&
+  rsync -a --delete "$export_dir/" ./amyskitchen/
+```
+
+Review and commit the changes in `amyskitchen/`. GitHub Pages publishes the updated folder with the rest of the portfolio.
+
 ---
 
 ## How to enable the custom domain (kyrahu.com)
