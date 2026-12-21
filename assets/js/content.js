@@ -22,8 +22,8 @@ window.SITE = {
 
     /* The one line on the home page. */
     tagline:
-      "<< ! UNDER CONSTRUCTION ! >>" +
-      "This site was made for my recent job search...going to make it more me!",
+      "Welcome to my website! Learn more about my work on About / Experience / Resume," +
+      "and more about my creative projects on Digital and Handmade!",
 
     /* A shorter professional positioning line (used on the About page). */
     positioning: "I build the operating systems that let fast-growing organizations scale.",
